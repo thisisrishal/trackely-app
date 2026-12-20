@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Trackely</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <img src="icon.png" alt="Trackely icon">
+    <a class="name" href="./">Trackely</a>
+    <nav><a href="privacy.html">Privacy</a><a href="mailto:trackely.support@gmail.com">Contact</a></nav>
+  </header>
+
+  <article>
+    <h1>Trackely Privacy Policy</h1>
+    <p class="meta">Last updated: 20 December 2026 · App: Trackely (com.trackely.expensetracker)</p>
+
+    <p>Trackely is an expense tracker that runs on your Android phone. This page explains what it reads, what it keeps, and what leaves your phone.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Your transactions, categories, budgets and notes stay on your phone. We run no server that receives them.</li>
+      <li>Trackely reads payment alerts so you do not have to type them in. It never asks for your bank password, card number or PIN.</li>
+      <li>Apart from backups to your own Google account (described below), the only data that leaves your phone is anonymous crash and usage data.</li>
+    </ul>
+
+    <h2>What Trackely reads</h2>
+    <ul>
+      <li><b>Bank SMS (SMS permission).</b> Trackely reads incoming bank and payment SMS to find the amount, whether money went out or came in, and who it was paid to. Messages that are not payment alerts are ignored. The text is processed on your phone.</li>
+      <li><b>Notifications (notification access).</b> Trackely reads payment notifications from bank and UPI apps for the same purpose. It does not read chats or other notifications.</li>
+      <li><b>Display over other apps.</b> Used only to show a small popup so you can pick a category for a new payment.</li>
+      <li><b>Notifications (post notifications).</b> Used to show daily summaries, budget alerts and reminders that you can turn off in Settings.</li>
+      <li><b>Fingerprint or screen lock.</b> If you turn on App lock, Trackely asks Android to check your fingerprint or screen lock. Trackely never sees your fingerprint.</li>
+      <li><b>Start at boot and battery settings.</b> Used so payment tracking keeps working after a restart.</li>
+      <li><b>Contacts (optional).</b> Used only when you pick a contact while adding a person to the Ledger, to fill in their name and number. Read on your phone, never uploaded.</li>
+      <li><b>Alarms and reminders.</b> Used so Ledger reminders arrive at the time you set.</li>
+    </ul>
+
+    <h2>What is stored</h2>
+    <p>Transactions, merchants, categories, accounts, budgets, notes and settings are stored in a database on your phone. Removing the app deletes them from the phone. If Backup is on in your phone settings and a screen lock is set, Android also saves a copy to your own Google account, encrypted with your screen lock so neither we nor Google can read it. Trackely skips this backup on phones that cannot encrypt it. Backup and CSV files exist only if you create them, and you choose where to save or send them.</p>
+
+    <h2>Google Drive backup (optional, off by default)</h2>
+    <p>If you turn it on, Trackely saves a backup of your Trackely data (payments, categories, accounts, payees, loans, ledger and app settings) to a hidden app folder in <i>your own</i> Google Drive.</p>
+    <ul>
+      <li>Trackely asks Google only for the <code>drive.appdata</code> permission. It can see only the files it created in that hidden folder, not your other Drive files, and it does not read your profile or contacts. It reads your Google account email only to show which account the backup goes to.</li>
+      <li>The backup goes straight from your phone to your Google account. Trackely has no server and cannot read it.</li>
+      <li>This data is used only to back up and restore your Trackely data. It is not shared with anyone, not used for ads, and not used to train AI models.</li>
+      <li>You can lock the backup with a password (AES-256 encryption on your phone). Without the password nobody, including Google and Trackely, can open it, and a lost password cannot be reset.</li>
+      <li>Trackely keeps the last two backups and deletes older ones. You can turn Drive backup off in Trackely's settings, and delete the backups at any time in Google Drive: Settings, Manage apps, Trackely, Delete hidden app data.</li>
+    </ul>
+    <p>Trackely's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+    <h2>What leaves your phone</h2>
+    <p>Trackely uses Google Firebase for:</p>
+    <ul>
+      <li><b>Crash reports (Crashlytics)</b> to fix crashes. They include device model, Android version, app version and the technical error.</li>
+      <li><b>Usage statistics (Analytics)</b> such as which screens are used and whether onboarding was completed.</li>
+      <li><b>Performance data (Performance Monitoring)</b> such as app start time.</li>
+      <li><b>Remote Config</b> to check whether a required update is available.</li>
+    </ul>
+    <p>We remove message text, amounts, payee names, UPI IDs and notes before anything is sent. We do not sell data, show ads, or share data with advertisers. Google processes this data under its own terms: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+    <h2>Ledger reminders and contacts</h2>
+    <p>Trackely never sends SMS or any other message by itself. For the Ledger (money people owe you, or you owe them), you can set a reminder. When it is due, Trackely shows you a notification with a message ready. Tapping SMS or WhatsApp opens that app with the message filled in, and nothing is sent unless you press Send there. If you pick a contact when adding a person, Trackely reads names and phone numbers on your phone only, to fill them in. Contacts are never uploaded or shared.</p>
+
+    <h2>Reporting a wrong reading</h2>
+    <p>If you tap the flag icon on a transaction, your email app opens with the message text prefilled. Phone numbers, long numbers, UPI IDs and individual names are removed first. Nothing is sent unless you press Send in your email app.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Revoke any permission in Android settings at any time. Trackely keeps working with manual entry.</li>
+      <li>Turn notifications off in Settings, Notifications.</li>
+      <li>Turn Google Drive backup off in Settings, and delete its backups from Google Drive as described above.</li>
+      <li>Delete all data on the phone by clearing the app's storage or uninstalling.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Trackely is not meant for children under 13.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date above changes and the new version is published at this address.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:trackely.support@gmail.com">trackely.support@gmail.com</a></p>
+  </article>
+
+  <footer>&copy; 2026 Trackely · <a href="./">Home</a></footer>
+</div>
+</body>
+</html>

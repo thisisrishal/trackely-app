@@ -1,0 +1,40 @@
+:root {
+  --bg: #f7f8fa; --card: #fff; --text: #1b1f24; --muted: #5b6470;
+  --accent: #1a73e8; --line: #e3e6ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111418; --card: #1a1e24; --text: #e8eaed; --muted: #9aa3ad; --accent: #8ab4f8; --line: #2a2f36; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+header.top img { width: 44px; height: 44px; border-radius: 10px; }
+header.top a.name { font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; }
+header.top nav { margin-left: auto; display: flex; gap: 16px; font-size: 15px; }
+.hero { display: grid; grid-template-columns: 1fr 220px; gap: 32px; align-items: center; }
+.hero h1 { font-size: 34px; line-height: 1.2; margin: 0 0 12px; }
+.hero p { color: var(--muted); margin: 0 0 20px; }
+.hero img.shot { width: 100%; border-radius: 22px; border: 1px solid var(--line); }
+.btn {
+  display: inline-block; background: var(--accent); color: #fff; padding: 12px 20px;
+  border-radius: 999px; text-decoration: none; font-weight: 600;
+}
+@media (prefers-color-scheme: dark) { .btn { color: #111418; } }
+.features { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+.features div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.features b { display: block; margin-bottom: 4px; }
+.features span { color: var(--muted); font-size: 15px; }
+article h1 { font-size: 30px; margin-bottom: 4px; }
+article h2 { font-size: 20px; margin-top: 32px; }
+article .meta { color: var(--muted); margin-top: 0; }
+article li { margin: 6px 0; }
+footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero img.shot { max-width: 240px; margin: 0 auto; display: block; }
+}
