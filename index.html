@@ -15,19 +15,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
   <link rel="preload" href="fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=cc3d0db5">
+  <link rel="stylesheet" href="style.css?v=0367f5a5">
 </head>
 <body>
 <header class="hero gold">
   <div class="in bar">
     <a class="brand" href="./"><img src="img/icon.webp" alt="" width="40" height="40">Trackely</a>
-    <nav><a class="opt" href="#features">Features</a><a href="privacy.html">Privacy</a><a href="mailto:trackely.support@gmail.com">Contact</a></nav>
+    <nav><a class="opt" href="#try">Try it</a><a class="opt" href="#features">Features</a><a href="privacy.html">Privacy</a><a href="mailto:trackely.support@gmail.com">Contact</a></nav>
   </div>
   <div class="in grid">
     <div class="words">
       <h1>Your UPI payments, added for you</h1>
       <p>Trackely reads your bank and UPI alerts on your phone and keeps your expenses up to date. No login. No ads.</p>
-      <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.trackely.expensetracker">Get it on Google Play</a><a class="btn line" href="#film">Watch the video</a></div>
+      <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.trackely.expensetracker">Get it on Google Play</a><a class="btn line" href="#try">Try it here</a></div>
     </div>
     <div class="pair">
       <div class="phone front"><img src="img/home_black.webp" data-screen="home" width="640" height="1386" alt="Trackely home screen with income, spending and recent payments"></div>
@@ -37,6 +37,24 @@
 </header>
 
 <main>
+<section class="try" id="try">
+  <div class="in">
+    <div class="words">
+      <div>
+        <h2>Try it. Nothing to install</h2>
+        <p class="lead">Watch Trackely add a payment for you, then tap around the phone, just like the real app.</p>
+        <button class="btn" id="pay" type="button">Make a pretend payment</button>
+      </div>
+      <div class="say" id="say" aria-live="polite"><b>This is Home</b>Your month at a glance, with the latest payments below.</div>
+    </div>
+    <div class="phone demo">
+      <div class="scr" id="scr" role="group" aria-label="Trackely demo">
+        <img src="demo/home_0_black.webp" width="800" height="1732" alt="Trackely home screen">
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="film ink" id="film">
   <div class="in">
     <div><h2>Still typing in every expense?</h2><p>See how Trackely fills itself in. It takes 21 seconds.</p></div>
@@ -153,8 +171,10 @@
   </div>
 </footer>
 
+<script src="demo.js?v=5ca5a589"></script>
 <script>
   document.querySelectorAll('[name=theme]').forEach(r => r.addEventListener('change', () => {
+    demoTheme(r.value);
     document.querySelectorAll('[data-screen]').forEach(i => {
       const t = 'flip' in i.dataset ? (r.value === 'black' ? 'white' : 'black') : r.value;
       i.src = `img/${i.dataset.screen}_${t}.webp`;
