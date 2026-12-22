@@ -3,40 +3,168 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trackely: Auto Money Manager</title>
-  <meta name="description" content="Trackely auto-tracks your spending from bank SMS and UPI alerts, on your phone. Budgets, insights, no login.">
+  <title>Trackely: UPI Expense Tracker</title>
+  <meta name="description" content="Trackely adds your UPI and bank payments for you, on your phone. Share a Google Pay statement for the rest. No login, no ads.">
+  <meta name="theme-color" content="#f5b82e">
+  <link rel="canonical" href="https://thisisrishal.github.io/trackely-app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trackely: your UPI payments, added for you">
+  <meta property="og:description" content="An expense tracker that fills itself in. No login, no ads.">
+  <meta property="og:url" content="https://thisisrishal.github.io/trackely-app/">
+  <meta property="og:image" content="https://thisisrishal.github.io/trackely-app/og.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
+  <link rel="preload" href="fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <img src="icon.png" alt="Trackely icon">
-    <a class="name" href="./">Trackely</a>
-    <nav><a href="privacy.html">Privacy</a><a href="mailto:trackely.support@gmail.com">Contact</a></nav>
-  </header>
-
-  <section class="hero">
-    <div>
-      <h1>The money manager that fills itself in.</h1>
-      <p>Every time your bank or a UPI app sends a payment alert, Trackely reads it on your phone and logs the amount, the payee and the category. No typing, no bank password, no sign-up.</p>
-      <a class="btn" href="https://play.google.com/store/apps/details?id=com.trackely.expensetracker">Get it on Google Play</a>
+<header class="hero gold">
+  <div class="in bar">
+    <a class="brand" href="./"><img src="img/icon.webp" alt="" width="40" height="40">Trackely</a>
+    <nav><a class="opt" href="#features">Features</a><a href="privacy.html">Privacy</a><a href="mailto:trackely.support@gmail.com">Contact</a></nav>
+  </div>
+  <div class="in grid">
+    <div class="words">
+      <h1>Your UPI payments, added for you</h1>
+      <p>Trackely reads your bank and UPI alerts on your phone and keeps your expenses up to date. No login. No ads.</p>
+      <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.trackely.expensetracker">Get it on Google Play</a><a class="btn line" href="#film">Watch the video</a></div>
     </div>
-    <img class="shot" src="home.png" alt="Trackely home screen">
-  </section>
+    <div class="pair">
+      <div class="phone front"><img src="img/home_black.webp" data-screen="home" width="640" height="1386" alt="Trackely home screen with income, spending and recent payments"></div>
+      <div class="phone back"><img src="img/home_white.webp" data-screen="home" data-flip width="640" height="1386" alt=""></div>
+    </div>
+  </div>
+</header>
 
-  <section class="features">
-    <div><b>Automatic tracking</b><span>From bank SMS and UPI payment notifications.</span></div>
-    <div><b>Budgets</b><span>Monthly and per category, with a nudge at 80% and 100%.</span></div>
-    <div><b>Insights</b><span>See where your money goes, by category and by person.</span></div>
-    <div><b>Ledger</b><span>Money you lent or borrowed, with reminders.</span></div>
-    <div><b>Private by design</b><span>Your transactions stay on your phone. No account, no server.</span></div>
-    <div><b>Your own backup</b><span>Optional backup to your own Google Drive, with an optional password.</span></div>
-  </section>
+<main>
+<section class="film ink" id="film">
+  <div class="in">
+    <div><h2>Still typing in every expense?</h2><p>See how Trackely fills itself in. It takes 21 seconds.</p></div>
+    <video controls playsinline preload="none" poster="video/poster.webp" width="1920" height="1080" aria-label="Trackely in 21 seconds"><source src="video/trackely.mp4" type="video/mp4"></video>
+  </div>
+</section>
 
-  <footer>
-    &copy; 2026 Trackely &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="mailto:trackely.support@gmail.com">trackely.support@gmail.com</a>
-  </footer>
-</div>
+<section class="tour" id="features">
+  <div class="in">
+    <div class="tour-top">
+      <h2>What it does for you</h2>
+      <div><p id="theme-label">Black or white? Try both.</p>
+        <div class="theme" role="radiogroup" aria-labelledby="theme-label">
+          <label><input type="radio" name="theme" value="black" checked><span>Black</span></label>
+          <label><input type="radio" name="theme" value="white"><span>White</span></label>
+        </div></div>
+    </div>
+    <div class="tour-grid">
+      <div>
+        <div class="step" data-step="home">
+          <h3>Payments add themselves</h3>
+          <p>When your bank or UPI app sends an alert, Trackely reads it on your phone and logs the amount, the payee and the category. The same alert twice is counted once.</p>
+          <div class="phone"><img src="img/home_black.webp" data-screen="home" width="640" height="1386" alt="Home, with income, spending and recent payments" loading=lazy></div>
+        </div>
+        <div class="step" data-step="gpay_found">
+          <h3>No bank text? Share the statement</h3>
+          <p>Banks may stop texting about payments of ₹500 or less from January 2027. Share your Google Pay statement PDF once a month. You see what is new first, and payments you already have are skipped.</p>
+          <div class="phone"><img src="img/gpay_found_black.webp" data-screen="gpay_found" width="640" height="1386" alt="A Google Pay statement with 42 payments found" loading=lazy></div>
+        </div>
+        <div class="step" data-step="missing">
+          <span class="new">New in 2.6</span><h3>It notices missing money</h3>
+          <p>Trackely compares the balance in your bank texts with your payments, and tells you when some money went out without a record.</p>
+          <div class="phone"><img src="img/missing_black.webp" data-screen="missing" width="640" height="1386" alt="A notice about money that Trackely did not see" loading=lazy></div>
+        </div>
+        <div class="step" data-step="safe_card">
+          <h3>Know what is safe to spend today</h3>
+          <p>One number for the day, after your bills and savings. Tap it to see how it is worked out.</p>
+          <div class="phone"><img src="img/safe_card_black.webp" data-screen="safe_card" width="640" height="1386" alt="Safe to spend today, with how it is worked out" loading=lazy></div>
+        </div>
+        <div class="step" data-step="insights">
+          <h3>See where your money goes</h3>
+          <p>Spending by category, month by month, with budgets that nudge you at 80% and 100%.</p>
+          <div class="phone"><img src="img/insights_black.webp" data-screen="insights" width="640" height="1386" alt="Spending by category" loading=lazy></div>
+        </div>
+        <div class="step" data-step="loans">
+          <h3>Every loan and EMI in one place</h3>
+          <p>Phone EMIs, card EMIs, Pay Later and bank loans: what is due next, and what is left to pay.</p>
+          <div class="phone"><img src="img/loans_black.webp" data-screen="loans" width="640" height="1386" alt="Loans and EMIs with what is left to pay" loading=lazy></div>
+        </div>
+        <div class="step" data-step="ledger">
+          <h3>Remember who owes you</h3>
+          <p>Keep track of money you lent or borrowed, and send a reminder by SMS or WhatsApp when you are ready.</p>
+          <div class="phone"><img src="img/ledger_black.webp" data-screen="ledger" width="640" height="1386" alt="Ledger of money lent and borrowed" loading=lazy></div>
+        </div>
+      </div>
+      <div class="held" aria-hidden="true"><div class="phone"><img src="img/home_black.webp" data-screen="home" data-for="home" width="640" height="1386" alt="" loading="lazy" class=on><img src="img/gpay_found_black.webp" data-screen="gpay_found" data-for="gpay_found" width="640" height="1386" alt="" loading="lazy"><img src="img/missing_black.webp" data-screen="missing" data-for="missing" width="640" height="1386" alt="" loading="lazy"><img src="img/safe_card_black.webp" data-screen="safe_card" data-for="safe_card" width="640" height="1386" alt="" loading="lazy"><img src="img/insights_black.webp" data-screen="insights" data-for="insights" width="640" height="1386" alt="" loading="lazy"><img src="img/loans_black.webp" data-screen="loans" data-for="loans" width="640" height="1386" alt="" loading="lazy"><img src="img/ledger_black.webp" data-screen="ledger" data-for="ledger" width="640" height="1386" alt="" loading="lazy"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="switch gold">
+  <div class="in">
+    <div>
+      <span class="new">New in 2.6</span>
+      <h2>Switching apps? Bring your history</h2>
+      <p>Export a CSV or Excel file from MyMoney, Money Manager or Cashew and open it in Trackely. Check what is in it before anything is saved, and undo it if you change your mind.</p>
+    </div>
+    <div class="found" role="img" aria-label="Example: 412 new payments found in an imported file">
+      <h3>Found 412 new payments</h3>
+      <dl><div><dt>Dates</dt><dd>1 Jan to 31 Dec 2025</dd></div><div><dt>Money out</dt><dd class="out">₹2,64,197</dd></div><div><dt>Money in</dt><dd class="into">₹6,24,000</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="safe ink">
+  <div class="in">
+    <h2>Your payments stay on your phone</h2>
+    <ul>
+      <li><b>No account</b>There is no sign-up, and no Trackely server that receives your transactions.</li>
+      <li><b>Never your bank password</b>Trackely does not ask for a password, card number or PIN. Prefer not to share SMS? It still works.</li>
+      <li><b>Backup is your choice</b>Keep a copy in your own Google Drive, with a password if you want one.</li>
+    </ul>
+    <a href="privacy.html">Read the privacy policy</a>
+  </div>
+</section>
+
+<section class="shots">
+  <div class="in"><h2>A closer look</h2></div>
+  <div class="strip" tabindex="0" role="region" aria-label="Trackely screenshots">
+      <a href="img/1_upi_payments_added.webp"><img src="img/1_upi_payments_added.webp" width="540" height="960" loading="lazy" alt="Your UPI payments, added for you"></a>
+      <a href="img/2_google_pay_statement.webp"><img src="img/2_google_pay_statement.webp" width="540" height="960" loading="lazy" alt="Bank stopped texting? Share your Google Pay statement"></a>
+      <a href="img/9_switch_apps.webp"><img src="img/9_switch_apps.webp" width="540" height="960" loading="lazy" alt="Switching apps? Bring your history"></a>
+      <a href="img/3_missing_money.webp"><img src="img/3_missing_money.webp" width="540" height="960" loading="lazy" alt="Spots money that went missing"></a>
+      <a href="img/4_safe_to_spend.webp"><img src="img/4_safe_to_spend.webp" width="540" height="960" loading="lazy" alt="Know what is safe to spend today"></a>
+      <a href="img/8_home_screen_widgets.webp"><img src="img/8_home_screen_widgets.webp" width="540" height="960" loading="lazy" alt="Your money on your home screen"></a>
+      <a href="img/6_loans_and_emis.webp"><img src="img/6_loans_and_emis.webp" width="540" height="960" loading="lazy" alt="Loans and EMIs in one place"></a>
+      <a href="img/7_who_owes_you.webp"><img src="img/7_who_owes_you.webp" width="540" height="960" loading="lazy" alt="Never forget who owes you"></a>
+      <a href="img/5_where_money_goes.webp"><img src="img/5_where_money_goes.webp" width="540" height="960" loading="lazy" alt="See where your money goes"></a>
+  </div>
+</section>
+
+<section class="last gold">
+  <div class="in">
+    <div><h2>Let it fill itself in</h2><p style="margin-top:16px">Free on Android. Version 2.6 is with Google for review and will arrive as an update.</p></div>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.trackely.expensetracker">Get it on Google Play</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot ink">
+  <div class="in">
+    <span>© 2026 Trackely</span><a href="privacy.html">Privacy policy</a><a href="mailto:trackely.support@gmail.com">trackely.support@gmail.com</a><a href="https://thisisrishal.github.io/">Made by Mohammed Rishal</a>
+    <span class="fine">Names and amounts in the pictures are made up. Trackely is not affiliated with or endorsed by Google. Google Pay and Google Play are trademarks of Google LLC.</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('[name=theme]').forEach(r => r.addEventListener('change', () => {
+    document.querySelectorAll('[data-screen]').forEach(i => {
+      const t = 'flip' in i.dataset ? (r.value === 'black' ? 'white' : 'black') : r.value;
+      i.src = `img/${i.dataset.screen}_${t}.webp`;
+    });
+  }));
+  const held = document.querySelectorAll('.held img');
+  const seen = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) held.forEach(i => i.classList.toggle('on', i.dataset.for === e.target.dataset.step));
+  }), { rootMargin: '-50% 0px -50% 0px' });
+  document.querySelectorAll('.step').forEach(s => seen.observe(s));
+</script>
 </body>
 </html>
