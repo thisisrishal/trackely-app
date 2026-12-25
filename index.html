@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
   <link rel="preload" href="fonts/inter-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=0367f5a5">
+  <link rel="stylesheet" href="style.css?v=58fa77a5">
 </head>
 <body>
 <header class="hero gold">
@@ -76,7 +76,7 @@
       <div>
         <div class="step" data-step="home">
           <h3>Payments add themselves</h3>
-          <p>When your bank or UPI app sends an alert, Trackely reads it on your phone and logs the amount, the payee and the category. The same alert twice is counted once.</p>
+          <p>When your bank or UPI app sends an alert, Trackely reads it on your phone and logs the amount, the payee and the category. The same alert twice is counted once. Wrong category? Fix it right from the alert.</p>
           <div class="phone"><img src="img/home_black.webp" data-screen="home" width="640" height="1386" alt="Home, with income, spending and recent payments" loading=lazy></div>
         </div>
         <div class="step" data-step="gpay_found">
@@ -85,7 +85,7 @@
           <div class="phone"><img src="img/gpay_found_black.webp" data-screen="gpay_found" width="640" height="1386" alt="A Google Pay statement with 42 payments found" loading=lazy></div>
         </div>
         <div class="step" data-step="missing">
-          <span class="new">New</span><h3>It notices missing money</h3>
+          <h3>It notices missing money</h3>
           <p>Trackely compares the balance in your bank texts with your payments, and tells you when some money went out without a record.</p>
           <div class="phone"><img src="img/missing_black.webp" data-screen="missing" width="640" height="1386" alt="A notice about money that Trackely did not see" loading=lazy></div>
         </div>
@@ -101,12 +101,12 @@
         </div>
         <div class="step" data-step="loans">
           <h3>Every loan and EMI in one place</h3>
-          <p>Phone EMIs, card EMIs, Pay Later and bank loans: what is due next, and what is left to pay.</p>
+          <p>Phone EMIs, card EMIs, Pay Later and bank loans: what is due next, and what is left to pay. Get a reminder the day before an EMI or card bill, and on the day.</p>
           <div class="phone"><img src="img/loans_black.webp" data-screen="loans" width="640" height="1386" alt="Loans and EMIs with what is left to pay" loading=lazy></div>
         </div>
         <div class="step" data-step="ledger">
           <h3>Remember who owes you</h3>
-          <p>Keep track of money you lent or borrowed, and send a reminder by SMS or WhatsApp when you are ready.</p>
+          <p>Split a payment and Trackely notes what each friend owes. Keep track of money you lent or borrowed, and send a reminder by SMS or WhatsApp when you are ready.</p>
           <div class="phone"><img src="img/ledger_black.webp" data-screen="ledger" width="640" height="1386" alt="Ledger of money lent and borrowed" loading=lazy></div>
         </div>
       </div>
@@ -120,11 +120,40 @@
     <div>
       <span class="new">New</span>
       <h2>Switching apps? Bring your history</h2>
-      <p>Export a CSV or Excel file from MyMoney, Money Manager or Cashew and open it in Trackely. Check what is in it before anything is saved, and undo it if you change your mind.</p>
+      <p>Export a CSV or Excel file from MyMoney, Money Manager or Cashew and open it in Trackely. Check what is in it before anything is saved, merge payments that look like duplicates, and undo it if you change your mind.</p>
     </div>
     <div class="found" role="img" aria-label="Example: 412 new payments found in an imported file">
       <h3>Found 412 new payments</h3>
       <dl><div><dt>Dates</dt><dd>1 Jan to 31 Dec 2025</dd></div><div><dt>Money out</dt><dd class="out">₹2,64,197</dd></div><div><dt>Money in</dt><dd class="into">₹6,24,000</dd></div></dl>
+    </div>
+  </div>
+</section>
+
+<section class="soon" id="next">
+  <div class="in">
+    <div class="soon-top">
+      <div>
+        <span class="new">Coming next, in version 2.8</span>
+        <h2>Your month, in cards</h2>
+        <p>When a month ends, Trackely shows it to you one card at a time: what you spent, where most of it went, and your best day for saving. Track a full month and it celebrates with you first.</p>
+      </div>
+      <div class="cards">
+        <img src="img/month_best.webp" width="560" height="999" alt="A green card: your best day for saving, 1 Nov" loading="lazy">
+        <img src="img/month_tracked.webp" width="560" height="999" alt="A gold card: you kept track of 67 payments" loading="lazy">
+        <img src="img/month_spent.webp" width="560" height="999" alt="A blue card: in all, you spent ₹41,246" loading="lazy">
+      </div>
+    </div>
+    <div class="soon-more">
+      <img src="img/number_pad.webp" width="900" height="870" alt="The number pad widget with ₹35 typed in, and buttons for Food, Travel, Groceries and Tea" loading="lazy">
+      <div>
+        <h3>Paid in cash? Add it from your home screen</h3>
+        <p>Put the number pad widget on your phone's home screen. Type the amount, pick a category if you like, and tap Expense. Trackely does not even open.</p>
+        <ul>
+          <li><b>Insights on one page</b>How you are doing and where the money went, without the clutter.</li>
+          <li><b>Your own transfers, as one row</b>Money moved between your accounts no longer looks like two payments.</li>
+          <li><b>More bank alerts are read</b>Including newer alerts from HDFC and SBI apps.</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -135,6 +164,7 @@
     <ul>
       <li><b>No account</b>There is no sign-up, and no Trackely server that receives your transactions.</li>
       <li><b>Never your bank password</b>Trackely does not ask for a password, card number or PIN. Prefer not to share SMS? It still works.</li>
+      <li><b>Hide amounts with one tap</b>For when someone is looking over your shoulder. You can lock the app with your fingerprint too.</li>
       <li><b>Backup is your choice</b>Keep a copy in your own Google Drive, with a password if you want one.</li>
     </ul>
     <a href="privacy.html">Read the privacy policy</a>
