@@ -9,13 +9,13 @@ const demoTheme = (() => {
     .map((s, i) => [s[0].toUpperCase() + s.slice(1), i * 80, 790, 80, 76, s]);
   const screens = {
     home: { tap: [['Safe to spend today', 16, 314, 368, 146, 'safe'], ['See all payments', 300, 482, 84, 38, 'transactions'], ['Add a payment', 328, 717, 56, 56, 'add'], ...tabs],
-      say: () => paid ? ['Lunch is already here', 'Trackely keeps ₹389 at Swiggy under Food & Dining. Tap "Safe to spend today" to see what is left.'] : ['This is Home', 'Your month at a glance, with the latest payments below.'] },
+      say: () => paid ? ['Lunch is already here', 'Trackely keeps ₹389 at Swiggy under Food. Tap "Safe to spend today" to see what is left.'] : ['This is Home', 'Your month at a glance, with the latest payments below.'] },
     transactions: { tap: [['Add a payment', 328, 717, 56, 56, 'add'], ...tabs], say: () => ['Every payment, by day', 'Trackely fills in the shop and the category for you.'] },
-    insights: { tap: tabs, say: () => ['Where your money goes', 'Spending by category for the month. Rent and bills take the most here.'] },
+    insights: { tap: tabs, say: () => ['Where your money goes', 'What you spent, what you kept, and your top categories. Rent and bills take the most here.'] },
     ledger: { tap: [['Open Arjun Nair', 0, 320, 400, 76, 'person'], ...tabs], say: () => ['Who owes you', 'Money you lent or borrowed. Tap Arjun to see what is between you.'] },
     settings: { tap: tabs, say: () => ['Make it yours', 'Choose when your month starts, back up to your own Google Drive, and more.'] },
-    safe: { tap: [['Close', 0, 0, 400, 476, 'home']], say: () => ['Safe to spend, worked out', `Income, less what you spent, bills still due and savings. That leaves ₹${paid ? '2,444' : '2,483'} a day. Tap above it to close.`] },
-    add: { tap: [['Close', 0, 0, 400, 100, 'home']], say: () => ['Paid in cash? Add it yourself', 'You can even type a sum like 240+60. Tap the top to close.'] },
+    safe: { tap: [['Close', 0, 0, 400, 476, 'home']], say: () => ['Safe to spend, worked out', `Income, less what you spent, bills still due and savings. That leaves ₹${paid ? '3,492' : '3,547'} a day. Tap above it to close.`] },
+    add: { tap: [['Close', 0, 0, 400, 88, 'home']], say: () => ['Paid in cash? Add it yourself', 'You can even type a sum like 240+60. Tap the top to close.'] },
     person: { tap: [['Back to Ledger', 0, 40, 64, 60, 'ledger']], say: () => ['Arjun owes you ₹2,500', 'Send a reminder by SMS or WhatsApp, or settle up when Arjun pays. Tap the arrow to go back.'] },
   };
   const next = { safe: 'home', person: 'ledger', add: 'home' };
@@ -81,7 +81,7 @@ const demoTheme = (() => {
     const added = document.createElement('div');
     added.className = 'added';
     scr.append(added);
-    tell('Lunch is added', 'Trackely sorted it under Food & Dining, and safe to spend went from ₹2,483 to ₹2,444 a day.');
+    tell('Lunch is added', 'Trackely sorted it under Food, and safe to spend went from ₹3,547 to ₹3,492 a day.');
     sms.classList.remove('in-view');
     await wait(450);
     sms.remove();

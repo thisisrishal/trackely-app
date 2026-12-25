@@ -17,7 +17,7 @@
 
   <article>
     <h1>Trackely Privacy Policy</h1>
-    <p class="meta">Last updated: 22 December 2026 · App: Trackely (com.trackely.expensetracker)</p>
+    <p class="meta">Last updated: 25 December 2026 · App: Trackely (com.trackely.expensetracker)</p>
 
     <p>Trackely is an expense tracker that runs on your Android phone. This page explains what it reads, what it keeps, and what leaves your phone.</p>
 
@@ -43,9 +43,12 @@
 
     <h2>What is stored</h2>
     <p>Transactions, merchants, categories, accounts, budgets, notes and settings are stored in a database on your phone. Removing the app deletes them from the phone. If Backup is on in your phone settings and a screen lock is set, Android also saves a copy to your own Google account, encrypted with your screen lock so neither we nor Google can read it. Trackely skips this backup on phones that cannot encrypt it. Backup and CSV files exist only if you create them, and you choose where to save or send them.</p>
+    <p>When a bank message or payment alert becomes a payment, its text is kept with that payment on your phone, and in your backups. This lets you check a payment against the message, and lets Trackely spot the same alert twice.</p>
+    <p>A bank message that names an amount but could not be read is also kept on your phone, 20 at most, and shown to you for 7 days so you can teach Trackely to read it. Payments you edit or delete can be brought back for 30 days.</p>
+    <p>We never receive this text, unless you report a problem and send it yourself.</p>
 
     <h2>Google Drive backup (optional, off by default)</h2>
-    <p>If you turn it on, Trackely saves a backup of your Trackely data (payments, categories, accounts, payees, loans, ledger and app settings) to a hidden app folder in <i>your own</i> Google Drive.</p>
+    <p>If you turn it on, Trackely saves a backup of your Trackely data (payments with their message text, categories, accounts, payees, loans, ledger and app settings) to a hidden app folder in <i>your own</i> Google Drive.</p>
     <ul>
       <li>Trackely asks Google only for the <code>drive.appdata</code> permission. It can see only the files it created in that hidden folder, not your other Drive files, and it does not read your profile or contacts. It reads your Google account email only to show which account the backup goes to.</li>
       <li>The backup goes straight from your phone to your Google account. Trackely has no server and cannot read it.</li>
